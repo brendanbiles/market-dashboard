@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T08:45:12.029367+00:00",
+  "last_updated": "2026-12-04T16:45:25.606758+00:00",
   "yield_curve": {
     "1M": 4.29,
     "3M": 4.33,
@@ -30,8 +30,8 @@
   "spread_10y_2y": 0.21,
   "economic": {
     "unemployment": {
-      "value": 4.1,
-      "date": "2026-10-01"
+      "value": 4.0,
+      "date": "2026-11-01"
     },
     "cpi_yoy": {
       "value": null,
