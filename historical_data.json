@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-30T08:57:21.587211",
+  "exported_at": "2026-12-31T08:55:46.534217",
   "yield_curves_monthly": [
     {
       "date": "1962-01-02",
@@ -62345,6 +62345,10 @@
     {
       "date": "2026-12-28",
       "spread": 0.19
+    },
+    {
+      "date": "2026-12-29",
+      "spread": 0.22
     }
   ],
   "economic_indicators": {
